@@ -1,0 +1,3 @@
+What is the [GameManager](https://github.com/HaveACookie/GameDevIntFinalSrcTree/blob/master/Assets/Scripts/Systems/GameManager.cs)?
+
+If you've worked on the project for a while now you might have noticed the variable "gm" pop up a lot in the code. Usually it comes in the form of "private GameManager gm;" or "gm = GameManager.instance".  This is because the gm or GameManager class is what keeps the entire game afloat by managing several key important functions for the game to work.  Whenever the player moves from scene to scene, the GameManager has to determine where the player should be depending on what door they entered and what 
